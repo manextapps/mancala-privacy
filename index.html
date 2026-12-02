@@ -2,10 +2,9 @@
 <html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
-  <meta name="robots" content="noindex">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy, Mancala</title>
-  <meta name="description" content="Privacy policy for the Android board game Mancala: what stays on your device and what Google's ad SDK collects.">
+  <meta name="description" content="Privacy policy for the Android board game Mancala: what stays on your device, what passes through our game server when you play online, and what Google's ad SDK collects.">
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#FAF6EF">
   <meta name="referrer" content="no-referrer">
@@ -17,14 +16,15 @@
 
   <header>
     <h1>Privacy Policy, Mancala</h1>
-    <p class="meta">Effective date: November 4, 2026</p>
+    <p class="meta">Effective date: December 2, 2026</p>
   </header>
 
   <main id="content">
     <section class="summary" aria-labelledby="summary-title">
       <h2 id="summary-title">In short</h2>
       <ul>
-        <li>Mancala has no account, no sign in and no server of our own. Your game data never reaches us.</li>
+        <li>Mancala has no account and no sign in. Games against the computer and games for two players on one phone never send your game data to us.</li>
+        <li>When you play online with a friend (one person hosts a room and the friend joins on their own phone with a 5 letter code), the room code, the two nicknames and the pits played in that game pass through our small game server, which runs on Cloudflare. A room is deleted automatically at most 24 hours after its last activity. We don't use it to identify you.</li>
         <li>Your progress, best times, daily streak and settings are stored only on your device.</li>
         <li>Ads in Mancala come from Google's ad SDK (Google AdMob). Google collects certain data, such as your IP address and advertising ID, to show ads, measure them and prevent fraud. This is described below.</li>
         <li>Where the law requires consent (for example in the EEA, the UK and Switzerland), you are asked before personalized ads are used, and you can change your choice at any time in <strong>Settings, Privacy choices</strong>.</li>
@@ -38,6 +38,7 @@
         <li><a href="#who-we-are">Who we are</a></li>
         <li><a href="#the-app">About the app</a></li>
         <li><a href="#collect">Data we collect</a></li>
+        <li><a href="#online">Playing online</a></li>
         <li><a href="#device">Data stored on your device</a></li>
         <li><a href="#ads">Advertising and Google's ad SDK</a></li>
         <li><a href="#consent">Consent and your ad choices</a></li>
@@ -62,34 +63,52 @@
 
     <section id="the-app">
       <h2>2. About the app</h2>
-      <p>Mancala is the classic seed sowing board game, played with the Kalah rules: six pits per side, four seeds per pit, and a store at each end. You can play the computer at three levels or play a friend on the same phone. All games are played on your device; there is no online play. An internet connection is used only for ads, for the ad consent form, for the optional purchase, and when you choose to open a link such as this policy.</p>
+      <p>Mancala is the classic seed sowing board game, played with the Kalah rules: six pits per side, four seeds per pit, and a store at each end. You can play the computer at three levels or play a friend on the same phone. These games run entirely on your device and work without an internet connection. You can also play a friend online: one of you hosts a room and shares a 5 letter code, the other joins on their own phone, and you both play the same board. An internet connection is used for playing online, for ads, for the ad consent form, for the optional purchase, for Google Play's review card, and when you choose to open a link such as this policy.</p>
     </section>
 
     <section id="collect">
       <h2>3. Data we collect</h2>
-      <p>We, the developer, do not operate a server for this app and do not collect, receive or store personal data about you. There is no account or sign in, no analytics or crash reporting tool of our own, and no Firebase.</p>
-      <p>Google, which provides the ads, collects some data directly through its software development kit (SDK). That is explained in <a href="#ads">section 5</a>. The optional purchase is processed by Google Play, see <a href="#purchases">section 8</a>.</p>
+      <p>There is no account or sign in, no analytics or crash reporting tool of our own, and no Firebase. The only data that reaches a server we run is the game data of a room when you play online, described in <a href="#online">section 4</a>. A game against the computer or on one phone never leaves your device.</p>
+      <p>Google, which provides the ads, collects some data directly through its software development kit (SDK). That is explained in <a href="#ads">section 6</a>. The optional purchase is processed by Google Play, see <a href="#purchases">section 9</a>.</p>
       <p>If you email us, we will receive your email address and whatever you choose to write. We use it only to reply and keep it only as long as needed for that purpose.</p>
     </section>
 
+    <section id="online">
+      <h2>4. Playing online</h2>
+      <p>When you host or join a room, the app connects to our game server. The server runs on <strong>Cloudflare Workers</strong>, and Cloudflare processes the data for us as our service provider. The server only passes the game between the two phones in the room and keeps it so a phone that loses its connection can catch up. The host's phone checks every move; the server doesn't play or judge the game.</p>
+      <p>For each room the server receives and keeps:</p>
+      <ul>
+        <li>The 5 letter room code.</li>
+        <li>The nickname each player types, at most 16 characters. Use any name you like; it does not have to be your real name. A blocked word is replaced by &ldquo;Player 1&rdquo; or &ldquo;Player 2&rdquo;. Both players see each other's nickname.</li>
+        <li>The pits played in the game, and the rematch and leave signals, so both phones show the same board and score.</li>
+        <li>Like any internet service, Cloudflare sees your device's IP address when the app connects. We use it only for short term limits that stop abuse (for example too many new rooms from one address), and we don't store it with the room.</li>
+      </ul>
+      <p>There is no chat and no other free text. Anyone who has a room's code can open the invite link page, which shows only the code and a button to open the app or Google Play.</p>
+      <p>A room and everything in it are deleted automatically at most 24 hours after the last activity in the room. We don't keep backups of rooms, don't share room data with anyone else and don't use game data for advertising.</p>
+      <p>If you install the app from an invite link, the app reads the room code from Google Play's install referrer once, on its first launch, so it can fill in the Join screen. The code stays on your device.</p>
+      <p>Cloudflare's own handling of data is described in the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>.</p>
+    </section>
+
     <section id="device">
-      <h2>4. Data stored on your device</h2>
+      <h2>5. Data stored on your device</h2>
       <p>So the game works, it saves the following information locally on your device. It is not sent to us.</p>
       <ul>
         <li>Game progress: the game you left half way, and your settings for the next game (level and who starts).</li>
         <li>Your statistics, such as wins, losses, streaks and your best score, per level.</li>
         <li>Counters used to pace ads (for example, how many games you finished since the last full screen ad).</li>
         <li>Settings: theme, sound and vibration, animation speed, reduced motion, whether you saw the rules, and whether ads were removed by a purchase.</li>
+        <li>For online play: the nickname you last used and how many online games you finished. While a game is running, the app also holds the room code and a seat key in memory, so it can rejoin after a dropped connection; they are gone when you leave the room or close the app.</li>
+        <li>Small notes the app keeps for itself, such as which version's &ldquo;what's new&rdquo; screen you already saw and when you last saw Google Play's review card.</li>
       </ul>
       <p>Google's ad, consent and billing libraries also store some information on your device, such as your consent choices, so that they work correctly.</p>
     </section>
 
     <section id="ads">
-      <h2>5. Advertising and Google's ad SDK</h2>
+      <h2>6. Advertising and Google's ad SDK</h2>
       <p>Mancala uses the Google Mobile Ads SDK (Google AdMob) to show ads and Google's User Messaging Platform (UMP) to request ad consent where required. The app shows:</p>
       <ul>
-        <li><strong>A banner ad</strong> at the bottom of the screen, kept clear of the board and the buttons.</li>
-        <li><strong>Full screen (interstitial) ads</strong>, only after a game has ended and you tap Rematch or Home, never during a game, never in your first three games, and then at most once every three finished games and at least three minutes apart.</li>
+        <li><strong>A banner ad</strong> at the bottom of the screen, kept clear of the board and the buttons. There is no banner on the online game screen.</li>
+        <li><strong>Full screen (interstitial) ads</strong>, only after a game has ended and you tap Rematch or Home, never during a game, never in your first three games, and then at most once every three finished games and at least three minutes apart. In online play the player who joined never sees one, and the host only after leaving the online game for Home.</li>
       </ul>
       <p>There are no rewarded ads. Both kinds of ads stop after the remove ads purchase.</p>
       <h3>What Google's ad SDK collects</h3>
@@ -112,90 +131,93 @@
     </section>
 
     <section id="consent">
-      <h2>6. Consent and your ad choices</h2>
+      <h2>7. Consent and your ad choices</h2>
       <p>Where it is required (for example in the European Economic Area, the United Kingdom and Switzerland, and, where enabled, certain U.S. states), the app shows Google's consent message when it starts. You can accept, decline or manage your choices.</p>
       <p>When privacy options are available for your region, you can review or change your choices at any time in the app under <strong>Settings, Privacy choices</strong>. If your choices mean ads cannot be requested, the game still works the same way.</p>
       <p>You can also manage ad personalization for your Google Account at <a href="https://myadcenter.google.com/">My Ad Center</a>.</p>
     </section>
 
     <section id="ad-id">
-      <h2>7. Your advertising ID</h2>
+      <h2>8. Your advertising ID</h2>
       <p>Android provides a resettable advertising ID. On most devices you can reset or delete it in <strong>Settings, Privacy, Ads</strong> (menu names vary by device and Android version). Deleting it stops apps from accessing it for advertising; resetting it replaces it with a new random ID. Some devices also offer ad privacy settings for the Android Privacy Sandbox in the same area.</p>
     </section>
 
     <section id="purchases">
-      <h2>8. In app purchase</h2>
+      <h2>9. In app purchase</h2>
       <p>You can buy a one time &ldquo;Remove ads&rdquo; upgrade. The purchase is made through Google Play Billing: Google handles the payment and your payment details, and we never see them. The app only receives confirmation from Google Play that the upgrade belongs to your Google account, so it can turn off the banner and full screen ads and restore the purchase on a new device (Settings, Restore purchase). Google's handling of purchases is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and the Google Play terms.</p>
     </section>
 
     <section id="permissions">
-      <h2>9. Android permissions</h2>
+      <h2>10. Android permissions</h2>
       <p>Mancala does not ask you for runtime permissions such as location, camera, contacts or storage. The installed app includes the following permissions, which are added by Google's libraries:</p>
       <ul>
-        <li><strong>Internet access and network state</strong>: to load ads, the consent form and the purchase screen.</li>
+        <li><strong>Internet access and network state</strong>: to play online, and to load ads, the consent form and the purchase screen.</li>
         <li><strong>Advertising ID</strong> (<code>com.google.android.gms.permission.AD_ID</code>): lets the ad SDK read the advertising ID.</li>
         <li><strong>Android ad services</strong> (<code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>): let the ad SDK use Android's Privacy Sandbox advertising features where the device supports them.</li>
         <li><strong>Google Play billing</strong> (<code>com.android.vending.BILLING</code>): lets the app offer the optional purchase.</li>
+        <li><strong>Install referrer</strong> (<code>com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE</code>): lets the app read the room code from an invite link it was installed from, as described in <a href="#online">section 4</a>.</li>
         <li><strong>Wake lock and foreground service</strong>: required by the Android WorkManager library that the ad SDK uses for background tasks. Mancala itself does not run a foreground service.</li>
       </ul>
     </section>
 
     <section id="children">
-      <h2>10. Children</h2>
-      <p>Mancala is not directed at children. We do not knowingly collect personal information from children, and the app itself does not collect personal information from anyone. Ads in the app are served by Google, which collects the data described in <a href="#ads">section 5</a>. If you are a parent or guardian and have questions or concerns, please contact us.</p>
+      <h2>11. Children</h2>
+      <p>Mancala is not directed at children. We do not knowingly collect personal information from children. The only personal information the app itself sends anywhere is the nickname typed for an online game, which does not have to be a real name and is deleted within 24 hours. Ads in the app are served by Google, which collects the data described in <a href="#ads">section 6</a>. If you are a parent or guardian and have questions or concerns, please contact us.</p>
     </section>
 
     <section id="retention">
-      <h2>11. Data retention and deletion</h2>
+      <h2>12. Data retention and deletion</h2>
       <ul>
-        <li><strong>Our servers</strong>: we have none, so we keep no copy of your game data.</li>
+        <li><strong>Our game server</strong>: a room is deleted automatically at most 24 hours after its last activity. If you want a room deleted sooner, email us the room code. Games against the computer or on one phone never reach the server.</li>
         <li><strong>On your device</strong>: game data stays until you clear the app's data in Android settings or uninstall the app.</li>
         <li><strong>Google</strong>: data collected by Google's ad SDK and by Google Play is retained according to Google's policies. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/retention">How Google retains data</a>.</li>
       </ul>
     </section>
 
     <section id="backup">
-      <h2>12. Device backup</h2>
+      <h2>13. Device backup</h2>
       <p>Mancala lets Android's backup feature include your game progress and settings, so they can be restored if you set up a new device. If backup is turned on in your device settings, Android may store this data in your Google Account backup or move it during a device to device transfer, under Google's terms and your device settings. Data stored by the ad and consent libraries is excluded from backup. You can turn backup off in your device's settings.</p>
     </section>
 
     <section id="links">
-      <h2>13. Sharing and links</h2>
-      <p>We do not sell or share your personal data, because we do not receive any. Apart from Google's libraries described above, the app sends information only when you choose to:</p>
+      <h2>14. Sharing and links</h2>
+      <p>We do not sell your personal data. Room data goes only to Cloudflare, which runs our game server, and to the other player in the room. Data sent through Google's libraries is described above. Apart from that, the app sends information only when you choose to:</p>
       <ul>
         <li><strong>Open a link</strong>, such as this privacy policy or another of our games on Google Play. This policy is hosted on GitHub Pages; GitHub may log visitors' IP addresses for security purposes under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>. This page uses no cookies, analytics or tracking scripts.</li>
+        <li><strong>Share a room</strong>: the share button opens Android's share sheet with an invite text and link. You choose the app and the person it goes to.</li>
+        <li><strong>Rate the app</strong>: after a win the app may show Google Play's own review card. Google Play handles it and any rating or review you leave; the app doesn't see what you choose.</li>
         <li><strong>Contact us</strong>: the app opens your email app with our address filled in. You decide what to send.</li>
       </ul>
     </section>
 
     <section id="security">
-      <h2>14. Security</h2>
-      <p>Because we do not collect your data, there is no copy of it on our side to protect or lose. Game data on your device is protected by Android's app sandbox. Google states that the data its ad SDK collects is encrypted in transit. No method of storage or transmission is completely secure, so we cannot guarantee absolute security.</p>
+      <h2>15. Security</h2>
+      <p>Room data is sent over an encrypted connection (HTTPS and secure WebSockets) and is deleted within 24 hours, as described above. Game data on your device is protected by Android's app sandbox. Google states that the data its ad SDK collects is encrypted in transit. No method of storage or transmission is completely secure, so we cannot guarantee absolute security.</p>
     </section>
 
     <section id="rights">
-      <h2>15. Your rights</h2>
+      <h2>16. Your rights</h2>
       <p>Depending on where you live, privacy laws such as the EU and UK General Data Protection Regulation (GDPR), Israel's Protection of Privacy Law, 5741 (1981), and U.S. state privacy laws may give you rights over your personal data. These can include the right to access, correct or delete it, to object to or restrict certain processing, to withdraw consent, and to complain to a data protection authority.</p>
       <ul>
-        <li>Since we hold no personal data about you, in most cases there is nothing for us to access or delete. Your game data is on your device and you can delete it as described in <a href="#retention">section 11</a>.</li>
-        <li>For data collected by Google, use your ad choices in the app (<a href="#consent">section 6</a>), your device's ad settings (<a href="#ad-id">section 7</a>), and Google's tools described in the Google Privacy Policy.</li>
+        <li>We hold no account data about you. Room data is deleted within 24 hours, and you can ask us to delete a room sooner. Your game data is on your device and you can delete it as described in <a href="#retention">section 12</a>.</li>
+        <li>For data collected by Google, use your ad choices in the app (<a href="#consent">section 7</a>), your device's ad settings (<a href="#ad-id">section 8</a>), and Google's tools described in the Google Privacy Policy.</li>
         <li>You can always contact us, and we will help as far as we are able.</li>
       </ul>
     </section>
 
     <section id="changes">
-      <h2>16. Changes to this policy</h2>
+      <h2>17. Changes to this policy</h2>
       <p>We may update this policy, for example if the app or the services it uses change. We will post the updated version on this page and change the effective date at the top. If a change is significant, we will also take reasonable steps to let you know, for example through the app's release notes.</p>
     </section>
 
     <section id="contact">
-      <h2>17. Contact</h2>
+      <h2>18. Contact</h2>
       <address>Email: <a href="mailto:manextapps@gmail.com">manextapps@gmail.com</a></address>
     </section>
   </main>
 
   <footer>
-    <p>Mancala, Privacy Policy. Effective date: November 4, 2026</p>
+    <p>Mancala, Privacy Policy. Effective date: December 2, 2026</p>
   </footer>
 </body>
 </html>
