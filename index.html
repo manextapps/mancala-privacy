@@ -2,6 +2,7 @@
 <html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
+  <meta name="robots" content="noindex">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy, Mancala</title>
   <meta name="description" content="Privacy policy for the Android board game Mancala: what stays on your device, what passes through our game server when you play online, and what Google's ad SDK collects.">
@@ -68,7 +69,7 @@
 
     <section id="collect">
       <h2>3. Data we collect</h2>
-      <p>There is no account or sign in, no analytics or crash reporting tool of our own, and no Firebase. The only data that reaches a server we run is the game data of a room when you play online, described in <a href="#online">section 4</a>. A game against the computer or on one phone never leaves your device.</p>
+      <p>There is no account or sign in, no analytics SDK or crash reporting tool in the app, and no Firebase. The only data that reaches a server we run is the game data of a room when you play online, plus the short usage log lines of our server, both described in <a href="#online">section 4</a>. A game against the computer or on one phone never leaves your device.</p>
       <p>Google, which provides the ads, collects some data directly through its software development kit (SDK). That is explained in <a href="#ads">section 6</a>. The optional purchase is processed by Google Play, see <a href="#purchases">section 9</a>.</p>
       <p>If you email us, we will receive your email address and whatever you choose to write. We use it only to reply and keep it only as long as needed for that purpose.</p>
     </section>
@@ -83,6 +84,7 @@
         <li>The pits played in the game, and the rematch and leave signals, so both phones show the same board and score.</li>
         <li>Like any internet service, Cloudflare sees your device's IP address when the app connects. We use it only for short term limits that stop abuse (for example too many new rooms from one address), and we don't store it with the room.</li>
       </ul>
+      <p><strong>Usage logs.</strong> To keep online play working and to count how often it is used, the server writes a short log line when a room is created, a player joins or rejoins, or an invite link is opened. A line holds the game, the room code, the type of event, the app version, the country and the name of the network the connection came from (for example a mobile carrier). It does not hold your IP address, your nickname or anything played in the game. Cloudflare keeps these lines for at most 7 days and then deletes them.</p>
       <p>There is no chat and no other free text. Anyone who has a room's code can open the invite link page, which shows only the code and a button to open the app or Google Play.</p>
       <p>A room and everything in it are deleted automatically at most 24 hours after the last activity in the room. We don't keep backups of rooms, don't share room data with anyone else and don't use game data for advertising.</p>
       <p>If you install the app from an invite link, the app reads the room code from Google Play's install referrer once, on its first launch, so it can fill in the Join screen. The code stays on your device.</p>
@@ -168,7 +170,7 @@
     <section id="retention">
       <h2>12. Data retention and deletion</h2>
       <ul>
-        <li><strong>Our game server</strong>: a room is deleted automatically at most 24 hours after its last activity. If you want a room deleted sooner, email us the room code. Games against the computer or on one phone never reach the server.</li>
+        <li><strong>Our game server</strong>: a room is deleted automatically at most 24 hours after its last activity. If you want a room deleted sooner, email us the room code. Games against the computer or on one phone never reach the server. Usage log lines (no IP address or nickname) are deleted after at most 7 days.</li>
         <li><strong>On your device</strong>: game data stays until you clear the app's data in Android settings or uninstall the app.</li>
         <li><strong>Google</strong>: data collected by Google's ad SDK and by Google Play is retained according to Google's policies. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/retention">How Google retains data</a>.</li>
       </ul>
